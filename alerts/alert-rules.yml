@@ -1,0 +1,6 @@
+groups:
+  - name: cpu-alerts
+    rules:
+      - alert: HighCPUUsage
+        expr: cpu_usage > 80
+        for: 2m

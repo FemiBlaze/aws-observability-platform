@@ -1,0 +1,99 @@
+# =========================
+# Terraform
+# =========================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+
+# Terraform variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock (OPTIONAL - keep if using teams)
+#.terraform.lock.hcl
+
+
+# =========================
+# Go (Application)
+# =========================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+app
+
+# Test binaries
+*.test
+
+# Go workspace
+go.work
+go.work.sum
+
+# Vendor (optional if not used)
+vendor/
+
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+*.env
+.env.*
+
+# AWS credentials (very important)
+.aws/
+credentials
+config
+
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+app.log
+
+
+# =========================
+# Docker
+# =========================
+*.tar
+docker/*.tar
+
+# Ignore local Docker artifacts
+.docker/
+docker/.cache/
+
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# Misc
+# =========================
+tmp/
+temp/
+*.tmp
